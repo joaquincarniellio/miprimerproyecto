@@ -1,0 +1,116 @@
+/* esto es un comentario en CSS */
+
+/* modifico todos los "li" de todos los "ul"*/
+ul li{
+    list-style-type: none;
+}
+
+li a{
+    color: black;
+    text-decoration: none;
+}
+
+li a:hover{
+    text-decoration: underline;
+    color: grey;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    padding: 0; /*propiedad de la CAJA*/
+    border-bottom: 1px grey solid;
+    padding: 50px;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+}
+
+ /* SELECTOR DE ID: utiliza un NUMERAL # antes del nombre del selector. 
+ generar comment con atajo: CTRL+}*/
+#video_banner{ 
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* SELECTOR DE CLASE: utiliza un punto . antes del nombre del selector */
+.titulo-seccion{
+    color: rgb(188, 20, 20);
+    text-align: center;
+    font-family: "Comic Sans MS";
+    font-size: 26.6px;
+    font-weight: 900;
+}
+
+.div-footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    align-items: center;
+}
+
+main div section img{
+    width: 200px;
+    height: auto;
+    border-radius: 50px; /*redondea las puntas*/
+    box-shadow: 10px 10px 5px gray; /*desplazamiento hotizontal,
+    desp. vertical, espesor de la sombra, color*/
+    margin-top: 40px;
+}
+
+main div section img:hover{
+    cursor: pointer;
+}
+
+/*ID los llamamos con #
+clases las llamamos con .*/
+#section-redes{
+display: flex;
+justify-content: space-around;
+width: 50%;
+}
+
+#section-redes li{
+    padding: 20px;
+}
+
+.imagen-seccion{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+/*estilos martes 14/4*/
+
+.img-redes{
+    width: 100px;
+}
+
+#derechos{
+    text-align: center;
+}
+
+footer{
+    background: linear-gradient(90deg,rgb(151, 42, 155) 0%, rgb(199, 160, 87) 50%, rgb(151, 42, 155) 100%);
+    color: rgb(255, 255, 255);
+}
+
+nav{
+    background: linear-gradient(90deg,rgb(151, 42, 155) 0%, rgb(199, 163, 87) 50%, rgb(151, 42, 155) 100%);
+    color: rgb(255, 255, 255);
+}
+
+body, ul, p{
+    margin: 0;
+}
+
+#main-nosotros{
+    display: inline-block;
+     padding: 50px 20px; /*primer valor es arriba-abajo, segundo valor derecha-izquierda */
+}
